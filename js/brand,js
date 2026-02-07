@@ -1,0 +1,99 @@
+let obj =[
+    {
+        product_image:"imagefolder/AppleiPhone11-b.jpg",
+        product_title:"iPhone 11",
+        product_discription:"Memory: 64/256/512GB Built-in, 4GB RAM, Display:6.1 Inches  ",
+        product_price:"Rs. 144,899",
+        buy_button:"Add to card",
+        
+    },
+    {
+        product_image:"imagefolder/InfinixGT20Pro-b.jpg",
+        product_title:"Infinix GT 20",
+        product_discription:"Memory:256GB Built-in, 12GB RAM,Display:Size 6.8 Inches  ",
+        product_price:"Rs. 99,999",
+        buy_button:"Add to card",
+        
+    },
+    {
+        product_image:"imagefolder/AppleiPhone15-b.jpg",
+        product_title:"iPhone 15 Pro",
+        product_discription:"Memory:128GB Built-in, 8GB RAM, Display:Size	6.1 Inches  ",
+        product_price:"Rs. 419,999",
+        buy_button:"Add to card",
+        
+    },
+    {
+        product_image:"imagefolder/OppoA12-b.jpg	",
+        product_title:"Oppo A12",
+        product_discription:"Memory:64GB Built-in, 4GB RAM ,Display:Size	6.22 Inches",
+        product_price:"Rs. 25,999",
+        buy_button:"Add to card",
+        
+    },
+    {
+        product_image:"	imagefolder/TecnoCamon17-b.jpg",
+        product_title:"Tecno Camon 17",
+        product_discription:"Memory:128GB Built-in, 6GB RAM ,Display:Size	6.6 Inches",
+        product_price:"Rs. 24,999",
+        buy_button:"Add to card",
+        
+    },
+    {
+        product_image:"imagefolder/VivoS1Pro-b.jpg",
+        product_title:"Vivo S1 Pro",
+        product_discription:"Memory:128GB Built-in, 8GB RAM  ,Display:Size	6.38 Inches ",
+        product_price:" Rs. 39,999.",
+        buy_button:"Add to card",
+        
+    },
+    {
+        product_image:"	imagefolder/SamsungGalaxyA02-b.jpg",
+        product_title:"Samsung Galaxy A02",
+        product_discription:"Memory:32GB Built-in, 3GB RAM  ,Display:32GB Built-in, 3GB RAM ",
+        product_price:"Rs. 16,699",
+        buy_button:"Add to card",
+        
+    },
+    {
+        product_image:"imagefolder/SamsungGalaxyA01-b (1).jpg",
+        product_title:"Samsung  Galaxy A01",
+        product_discription:"Memory:16GB Built-in, 2GB RAM  ,Display:Size	5.7 Inches",
+        product_price:"Rs. 15,999",
+        buy_button:"Add to card",
+        
+    },
+    {
+        product_image:"https://www.whatmobile.com.pk/admin/images/Apple/AppleiPhoneSE2020-b.jpg",
+        product_title:"iPhone SE 2020",
+        product_discription:"Memory: 64/128/256GB Built-in, 3GB RAM, Display: Size	4.7 Inches ",
+        product_price:" Rs. 92,499.",
+        buy_button:"Add to card",
+        
+    },
+    {
+        product_image:"imagefolder/InfinixHot20s-b.jpg",
+        product_title:"Infinix  Hot 20s",
+        product_discription:"Memory:128GB Built-in, 8GB RAM ,Display:Size 6.78 Inches ",
+        product_price:"Rs. 34,999",
+        buy_button:"Add to card",
+        
+    }
+   
+]
+
+
+for(let a = 0; a< obj.length; a++)
+{
+    document.getElementById("card").innerHTML +=`
+    <div class="product-card">
+          <img src="${obj[a].product_image}" alt="Product Image" class="product-image">
+          <h2 class="product-title">${obj[a].product_title}</h2>
+          <p class="product-description">${obj[a].product_discription}</p>
+          <p class="product-price">${obj[a].product_price}</p>
+          <button class="buy-button">${obj[a].buy_button}</button>
+      </div>
+    
+    
+    `
+}
